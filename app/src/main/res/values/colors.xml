@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Cores principais -->
+    <color name="colorPrimary">#358c9c</color>
+    <color name="colorPrimaryDark">#2a6f7c</color>
+    <color name="colorAccent">#FF4081</color>
+    
+    <!-- Cores primárias -->
+    <color name="primary">#358c9c</color>
+    <color name="primary_dark">#2a6f7c</color>
+    <color name="accent">#FF4081</color>
+    <color name="secondary">#FF9800</color>
+    
+    <!-- Cores de fundo -->
+    <color name="background">#F5F5F5</color>
+    <color name="background_secondary">#E0E0E0</color>
+    <color name="backgroundLight">#FFFFFF</color>
+    <color name="backgroundDark">#F5F5F5</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="primary_surface">#FFFFFF</color>
+    
+    <!-- Cores de texto -->
+    <color name="textPrimary">#212121</color>
+    <color name="textSecondary">#757575</color>
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#757575</color>
+    <color name="text_tertiary">#BDBDBD</color>
+    <color name="text_on_primary">#FFFFFF</color>
+    <color name="text_on_secondary">#FFFFFF</color>
+    
+    <!-- Cores de status -->
+    <color name="statusApproved">#4CAF50</color>
+    <color name="statusPending">#FF9800</color>
+    <color name="statusRejected">#F44336</color>
+    <color name="status_approved">#4CAF50</color>
+    <color name="status_pending">#FF9800</color>
+    <color name="status_rejected">#F44336</color>
+    
+    <!-- Cores de ação -->
+    <color name="success">#4CAF50</color>
+    <color name="error">#F44336</color>
+    <color name="info">#2196F3</color>
+    
+    <!-- Cores de UI -->
+    <color name="divider">#E0E0E0</color>
+    <color name="star_filled">#FFC107</color>
+    <color name="star_empty">#E0E0E0</color>
+    
+    <!-- Cores básicas -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    
+    <!-- Selector de chip (será definido em res/color/chip_background_selector.xml) -->
+</resources>

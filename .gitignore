@@ -1,0 +1,14 @@
+# Built files
+build/
+app/build/
+.gradle/
+
+# Local config (contains SDK path, not for git)
+local.properties
+
+# IntelliJ / Android Studio
+.idea/
+*.iml
+
+# Node (if React Native)
+node_modules/

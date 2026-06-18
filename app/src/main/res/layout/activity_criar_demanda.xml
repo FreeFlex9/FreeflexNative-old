@@ -1,0 +1,368 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/background"
+    android:fitsSystemWindows="true">
+
+    <!-- Header -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/bg_header_gradient"
+        android:padding="20dp"
+        android:gravity="center_vertical"
+        android:elevation="4dp">
+        
+        <androidx.cardview.widget.CardView
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            app:cardCornerRadius="20dp"
+            app:cardElevation="0dp"
+            app:cardBackgroundColor="#22FFFFFF">
+            
+            <ImageView
+                android:id="@+id/btnBackCriar"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:src="@android:drawable/ic_menu_revert"
+                android:padding="10dp"
+                android:scaleType="centerInside"
+                app:tint="@color/text_on_primary"/>
+        </androidx.cardview.widget.CardView>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Nova Demanda"
+            android:textColor="@color/text_on_primary"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:layout_marginStart="16dp"/>
+    </LinearLayout>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:padding="16dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <!-- Card Principal -->
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:cardCornerRadius="20dp"
+                app:cardElevation="2dp"
+                app:cardBackgroundColor="@color/surface">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="20dp">
+
+                    <!-- Seção: Serviço -->
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Tipo de Serviço"
+                        android:textStyle="bold"
+                        android:textSize="14sp"
+                        android:textColor="@color/text_primary"
+                        android:layout_marginBottom="8dp"/>
+                        
+                    <Spinner
+                        android:id="@+id/spinnerServico"
+                        android:layout_width="match_parent"
+                        android:layout_height="52dp"
+                        android:background="@drawable/bg_spinner"
+                        android:padding="12dp"
+                        android:layout_marginBottom="20dp"/>
+
+                    <!-- Seção: Data e Hora -->
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Data e Horário"
+                        android:textStyle="bold"
+                        android:textSize="14sp"
+                        android:textColor="@color/text_primary"
+                        android:layout_marginBottom="8dp"/>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:layout_marginBottom="16dp">
+                        
+                        <LinearLayout
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:orientation="vertical"
+                            android:layout_marginEnd="8dp">
+                            
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="Data"
+                                android:textSize="12sp"
+                                android:textColor="@color/text_secondary"
+                                android:layout_marginBottom="4dp"/>
+                                
+                            <EditText
+                                android:id="@+id/editData"
+                                android:layout_width="match_parent"
+                                android:layout_height="48dp"
+                                android:hint="DD/MM/AAAA"
+                                android:focusable="false"
+                                android:inputType="date"
+                                android:background="@drawable/bg_input_rounded"
+                                android:textColor="@color/text_primary"
+                                android:textColorHint="@color/text_tertiary"
+                                android:textSize="14sp"/>
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:orientation="vertical"
+                            android:layout_marginStart="8dp">
+                            
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="Hora Início"
+                                android:textSize="12sp"
+                                android:textColor="@color/text_secondary"
+                                android:layout_marginBottom="4dp"/>
+                                
+                            <EditText
+                                android:id="@+id/editHora"
+                                android:layout_width="match_parent"
+                                android:layout_height="48dp"
+                                android:hint="HH:MM"
+                                android:focusable="false"
+                                android:inputType="time"
+                                android:background="@drawable/bg_input_rounded"
+                                android:textColor="@color/text_primary"
+                                android:textColorHint="@color/text_tertiary"
+                                android:textSize="14sp"/>
+                        </LinearLayout>
+                    </LinearLayout>
+
+                    <!-- Duração e Quantidade -->
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:layout_marginBottom="20dp">
+
+                        <LinearLayout
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:orientation="vertical"
+                            android:layout_marginEnd="8dp">
+                            
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="Duração (horas)"
+                                android:textSize="12sp"
+                                android:textColor="@color/text_secondary"
+                                android:layout_marginBottom="4dp"/>
+                                
+                            <Spinner
+                                android:id="@+id/spinnerDuracao"
+                                android:layout_width="match_parent"
+                                android:layout_height="48dp"
+                                android:background="@drawable/bg_spinner"/>
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:orientation="vertical"
+                            android:layout_marginStart="8dp">
+                            
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="Qtd. Prestadores"
+                                android:textSize="12sp"
+                                android:textColor="@color/text_secondary"
+                                android:layout_marginBottom="4dp"/>
+                                
+                            <EditText
+                                android:id="@+id/editQtd"
+                                android:layout_width="match_parent"
+                                android:layout_height="48dp"
+                                android:inputType="number"
+                                android:text="1"
+                                android:background="@drawable/bg_input_rounded"
+                                android:textColor="@color/text_primary"
+                                android:textSize="14sp"
+                                android:gravity="center"/>
+                        </LinearLayout>
+                    </LinearLayout>
+
+                    <!-- Separador -->
+                    <View
+                        android:layout_width="match_parent"
+                        android:layout_height="1dp"
+                        android:background="@color/divider"
+                        android:layout_marginBottom="20dp"/>
+
+                    <!-- Seção: Endereço -->
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Endereço do Serviço"
+                        android:textStyle="bold"
+                        android:textSize="14sp"
+                        android:textColor="@color/text_primary"
+                        android:layout_marginBottom="12dp"/>
+                    
+                    <EditText
+                        android:id="@+id/editCep"
+                        android:layout_width="match_parent"
+                        android:layout_height="48dp"
+                        android:hint="CEP"
+                        android:inputType="number"
+                        android:background="@drawable/bg_input_rounded"
+                        android:textColor="@color/text_primary"
+                        android:textColorHint="@color/text_tertiary"
+                        android:layout_marginBottom="12dp"/>
+                    
+                    <EditText
+                        android:id="@+id/editLogradouro"
+                        android:layout_width="match_parent"
+                        android:layout_height="48dp"
+                        android:hint="Rua / Av."
+                        android:background="@drawable/bg_input_rounded"
+                        android:textColor="@color/text_primary"
+                        android:textColorHint="@color/text_tertiary"
+                        android:layout_marginBottom="12dp"/>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:layout_marginBottom="12dp">
+                        
+                        <EditText
+                            android:id="@+id/editNumero"
+                            android:layout_width="0dp"
+                            android:layout_weight="1"
+                            android:layout_height="48dp"
+                            android:hint="Número"
+                            android:inputType="number"
+                            android:background="@drawable/bg_input_rounded"
+                            android:textColor="@color/text_primary"
+                            android:textColorHint="@color/text_tertiary"/>
+                            
+                        <EditText
+                            android:id="@+id/editBairro"
+                            android:layout_width="0dp"
+                            android:layout_weight="2"
+                            android:layout_height="48dp"
+                            android:hint="Bairro"
+                            android:background="@drawable/bg_input_rounded"
+                            android:textColor="@color/text_primary"
+                            android:textColorHint="@color/text_tertiary"
+                            android:layout_marginStart="8dp"/>
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:layout_marginBottom="20dp">
+                        
+                        <EditText
+                            android:id="@+id/editCidade"
+                            android:layout_width="0dp"
+                            android:layout_weight="2"
+                            android:layout_height="48dp"
+                            android:hint="Cidade"
+                            android:background="@drawable/bg_input_rounded"
+                            android:textColor="@color/text_primary"
+                            android:textColorHint="@color/text_tertiary"/>
+                            
+                        <EditText
+                            android:id="@+id/editEstado"
+                            android:layout_width="0dp"
+                            android:layout_weight="1"
+                            android:layout_height="48dp"
+                            android:hint="UF"
+                            android:maxLength="2"
+                            android:background="@drawable/bg_input_rounded"
+                            android:textColor="@color/text_primary"
+                            android:textColorHint="@color/text_tertiary"
+                            android:layout_marginStart="8dp"
+                            android:inputType="textCapCharacters"/>
+                    </LinearLayout>
+
+                    <!-- Separador -->
+                    <View
+                        android:layout_width="match_parent"
+                        android:layout_height="1dp"
+                        android:background="@color/divider"
+                        android:layout_marginBottom="20dp"/>
+
+                    <!-- Seção: Descrição -->
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Descrição do Serviço"
+                        android:textStyle="bold"
+                        android:textSize="14sp"
+                        android:textColor="@color/text_primary"
+                        android:layout_marginBottom="8dp"/>
+                        
+                    <EditText
+                        android:id="@+id/editDescricao"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:hint="Detalhes do serviço que deseja contratar..."
+                        android:gravity="top"
+                        android:minLines="4"
+                        android:background="@drawable/bg_input_rounded"
+                        android:textColor="@color/text_primary"
+                        android:textColorHint="@color/text_tertiary"
+                        android:inputType="textMultiLine"/>
+
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <!-- Botão Publicar -->
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnSalvarDemanda"
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                android:text="Publicar Demanda"
+                android:backgroundTint="@color/success"
+                android:textColor="@color/text_on_primary"
+                android:textSize="16sp"
+                android:textAllCaps="false"
+                app:cornerRadius="20dp"
+                android:layout_marginTop="20dp"
+                android:layout_marginBottom="16dp"
+                android:elevation="4dp"
+                app:icon="@android:drawable/ic_menu_send"
+                app:iconTint="@color/text_on_primary"
+                app:iconGravity="textStart"
+                app:iconPadding="12dp"/>
+
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>
